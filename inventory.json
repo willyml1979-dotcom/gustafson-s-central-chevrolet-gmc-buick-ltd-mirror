@@ -1,7 +1,7 @@
 {
   "dealership": "Gustafson S Central Chevrolet Gmc Buick Ltd",
-  "generated_at": "2026-11-18T13:09:15",
-  "vehicle_count": 120,
+  "generated_at": "2026-12-09T21:02:19",
+  "vehicle_count": 125,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -22,11 +22,27 @@
       "price_currency": "CAD"
     },
     {
+      "name": "GMC Sierra 1500 2020 for salein 100 Mile House",
+      "vin": "1GTU9DED9LZ369904",
+      "url": "https://willyml1979-dotcom.github.io/gustafson-s-central-chevrolet-gmc-buick-ltd-mirror/used/e5cc56f08f16.html",
+      "condition": "used",
+      "price": 36995.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Buick Encore GX 2021 for salein 100 Mile House",
       "vin": "KL4MMGSL0MB150099",
       "url": "https://willyml1979-dotcom.github.io/gustafson-s-central-chevrolet-gmc-buick-ltd-mirror/used/79ca0ee5c742.html",
       "condition": "used",
       "price": 19995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "GMC Canyon 2022 for salein 100 Mile House",
+      "vin": "1GTG6EEN3N1179568",
+      "url": "https://willyml1979-dotcom.github.io/gustafson-s-central-chevrolet-gmc-buick-ltd-mirror/used/1b36a0dd86d0.html",
+      "condition": "used",
+      "price": 36995.0,
       "price_currency": "CAD"
     },
     {
@@ -260,6 +276,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2020 GMC Sierra 1500 SLTin 100 Mile House",
+      "vin": "1GTU9DED9LZ369904",
+      "url": "https://willyml1979-dotcom.github.io/gustafson-s-central-chevrolet-gmc-buick-ltd-mirror/used/1f8ec10c92e1.html",
+      "year": 2020,
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "condition": "used",
+      "price": 36995.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2021 Buick Encore GX Essence AWDin 100 Mile House",
       "vin": "KL4MMGSL0MB150099",
       "url": "https://willyml1979-dotcom.github.io/gustafson-s-central-chevrolet-gmc-buick-ltd-mirror/used/c6a250ae49af.html",
@@ -268,6 +295,17 @@
       "model": "Encore GX",
       "condition": "used",
       "price": 19995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022 GMC Canyon 4wd Denaliin 100 Mile House",
+      "vin": "1GTG6EEN3N1179568",
+      "url": "https://willyml1979-dotcom.github.io/gustafson-s-central-chevrolet-gmc-buick-ltd-mirror/used/359ae2e52cc4.html",
+      "year": 2022,
+      "make": "GMC",
+      "model": "Canyon",
+      "condition": "used",
+      "price": 36995.0,
       "price_currency": "CAD"
     },
     {
@@ -326,6 +364,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2025 Chevrolet Silverado 3500HD LTin 100 Mile House",
+      "vin": "2GC4KTEYXS1107494",
+      "url": "https://willyml1979-dotcom.github.io/gustafson-s-central-chevrolet-gmc-buick-ltd-mirror/used/9425f238cef9.html",
+      "year": 2025,
+      "make": "Chevrolet",
+      "model": "Silverado 3500HD",
+      "condition": "used",
+      "price": 78995.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "New 2025 GMC Acadia At4 Awdin 100 Mile House",
       "vin": "1GKENPRS6SJ199397",
       "url": "https://willyml1979-dotcom.github.io/gustafson-s-central-chevrolet-gmc-buick-ltd-mirror/new/d61e5c7dbcdf.html",
@@ -368,14 +417,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Buick Envista ",
+      "name": "2026 Buick Envistain 100 Mile House",
       "vin": "KL47LAE21TB228498",
       "url": "https://willyml1979-dotcom.github.io/gustafson-s-central-chevrolet-gmc-buick-ltd-mirror/used/180b9eeef0a3.html",
       "year": 2026,
       "make": "Buick",
-      "model": "Envista",
+      "model": "Envistain 100 Mile House",
       "condition": "used",
-      "price": 30995.0,
+      "price": 32149.0,
       "price_currency": "CAD"
     },
     {
@@ -421,14 +470,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Chevrolet Colorado ",
+      "name": "2026 Chevrolet Coloradoin 100 Mile House",
       "vin": "1GCPTCEK2T1314037",
       "url": "https://willyml1979-dotcom.github.io/gustafson-s-central-chevrolet-gmc-buick-ltd-mirror/used/7f01b3c642bc.html",
       "year": 2026,
       "make": "Chevrolet",
-      "model": "Colorado",
+      "model": "Coloradoin 100 Mile House",
       "condition": "used",
-      "price": 56214.0,
+      "price": 42299.0,
       "price_currency": "CAD"
     },
     {
@@ -482,14 +531,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Chevrolet Silverado 1500 ",
+      "name": "2026 Chevrolet Silverado 1500in 100 Mile House",
       "vin": "3GCUKDED4TG418494",
       "url": "https://willyml1979-dotcom.github.io/gustafson-s-central-chevrolet-gmc-buick-ltd-mirror/used/07522fb335cb.html",
       "year": 2026,
       "make": "Chevrolet",
-      "model": "Silverado 1500",
+      "model": "Silverado",
       "condition": "used",
-      "price": 66995.0,
+      "price": 51799.0,
       "price_currency": "CAD"
     },
     {
@@ -503,14 +552,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Chevrolet Silverado 3500HD ",
+      "name": "2026 Chevrolet Silverado 3500HDin 100 Mile House",
       "vin": "2GC4KUEY7T1234064",
       "url": "https://willyml1979-dotcom.github.io/gustafson-s-central-chevrolet-gmc-buick-ltd-mirror/used/b9882f632157.html",
       "year": 2026,
       "make": "Chevrolet",
-      "model": "Silverado 3500HD",
+      "model": "Silverado 3500",
       "condition": "used",
-      "price": 99995.0,
+      "price": 69299.0,
       "price_currency": "CAD"
     },
     {
@@ -675,14 +724,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 GMC Canyon ",
+      "name": "2026 GMC Canyonin 100 Mile House",
       "vin": "1GTP2BEK4T1298548",
       "url": "https://willyml1979-dotcom.github.io/gustafson-s-central-chevrolet-gmc-buick-ltd-mirror/used/db92e27d7897.html",
       "year": 2026,
       "make": "GMC",
-      "model": "Canyon",
+      "model": "Canyonin 100 Mile House",
       "condition": "used",
-      "price": 62224.0,
+      "price": 54599.0,
       "price_currency": "CAD"
     },
     {
@@ -1034,14 +1083,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Chevrolet Traverse ",
+      "name": "2027 Chevrolet Traversein 100 Mile House",
       "vin": "1GNEVJKS6VJ152563",
       "url": "https://willyml1979-dotcom.github.io/gustafson-s-central-chevrolet-gmc-buick-ltd-mirror/used/393ef965aae3.html",
       "year": 2027,
       "make": "Chevrolet",
-      "model": "Traverse",
+      "model": "Traversein 100 Mile House",
       "condition": "used",
-      "price": 63789.0,
+      "price": 55349.0,
       "price_currency": "CAD"
     },
     {
@@ -1131,14 +1180,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 GMC Terrain ",
+      "name": "2027 GMC Terrainin 100 Mile House",
       "vin": "3GKALUEG5VL151844",
       "url": "https://willyml1979-dotcom.github.io/gustafson-s-central-chevrolet-gmc-buick-ltd-mirror/used/011f249b853f.html",
       "year": 2027,
       "make": "GMC",
-      "model": "Terrain",
+      "model": "Terrainin 100 Mile House",
       "condition": "used",
-      "price": 50139.0,
+      "price": 41549.0,
       "price_currency": "CAD"
     },
     {
@@ -1153,6 +1202,7 @@
     },
     {
       "name": "2027 GMC Yukon XLin 100 Mile House",
+      "vin": "1GKS2JKL9VR147358",
       "url": "https://willyml1979-dotcom.github.io/gustafson-s-central-chevrolet-gmc-buick-ltd-mirror/used/3a6542649005.html",
       "year": 2027,
       "make": "GMC",
