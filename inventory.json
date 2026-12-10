@@ -1,7 +1,7 @@
 {
   "dealership": "Gustafson S Central Chevrolet Gmc Buick Ltd",
-  "generated_at": "2026-12-09T21:02:19",
-  "vehicle_count": 125,
+  "generated_at": "2026-12-09T22:05:15",
+  "vehicle_count": 127,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -94,6 +94,14 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Buick Encore 2026 for salein 100 Mile House",
+      "vin": "KL4AMCSL2TB349746",
+      "url": "https://willyml1979-dotcom.github.io/gustafson-s-central-chevrolet-gmc-buick-ltd-mirror/new/0a0e5d07a001.html",
+      "condition": "new",
+      "price": 38088.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Buick Envision 2026 for salein 100 Mile House",
       "vin": "LRBFZMR46TD114920",
       "url": "https://willyml1979-dotcom.github.io/gustafson-s-central-chevrolet-gmc-buick-ltd-mirror/new/be6a59b39903.html",
@@ -150,6 +158,14 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Chevrolet TrailBlazer 2026 for salein 100 Mile House",
+      "vin": "KL79MNSL2TB338117",
+      "url": "https://willyml1979-dotcom.github.io/gustafson-s-central-chevrolet-gmc-buick-ltd-mirror/new/7d4aee42f651.html",
+      "condition": "new",
+      "price": 33444.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Chevrolet Trax 2026 for salein 100 Mile House",
       "vin": "KL77LKE25TC254413",
       "url": "https://willyml1979-dotcom.github.io/gustafson-s-central-chevrolet-gmc-buick-ltd-mirror/new/ca0b40fb236c.html",
@@ -175,10 +191,10 @@
     },
     {
       "name": "GMC Sierra 2026 for salein 100 Mile House",
-      "vin": "3GTUUCED5TG387325",
+      "vin": "3GTUUCED5TG387695",
       "url": "https://willyml1979-dotcom.github.io/gustafson-s-central-chevrolet-gmc-buick-ltd-mirror/new/7b3f08ca964f.html",
       "condition": "new",
-      "price": 64995.0,
+      "price": 66995.0,
       "price_currency": "CAD"
     },
     {
@@ -186,7 +202,7 @@
       "vin": "3GTUUGE84TG168270",
       "url": "https://willyml1979-dotcom.github.io/gustafson-s-central-chevrolet-gmc-buick-ltd-mirror/new/60c3a10ada8a.html",
       "condition": "new",
-      "price": 78995.0,
+      "price": 80995.0,
       "price_currency": "CAD"
     },
     {
@@ -194,7 +210,7 @@
       "vin": "1GT4UTEY9TF446123",
       "url": "https://willyml1979-dotcom.github.io/gustafson-s-central-chevrolet-gmc-buick-ltd-mirror/new/2203ad9c1141.html",
       "condition": "new",
-      "price": 100495.0,
+      "price": 93579.0,
       "price_currency": "CAD"
     },
     {
@@ -428,6 +444,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "New 2026 Buick Encore Gx Preferred - Awdin 100 Mile House",
+      "vin": "KL4AMCSL2TB349746",
+      "url": "https://willyml1979-dotcom.github.io/gustafson-s-central-chevrolet-gmc-buick-ltd-mirror/new/04c078c6f11c.html",
+      "year": 2026,
+      "make": "Buick",
+      "model": "Encore GX",
+      "condition": "new",
+      "price": 38088.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "New 2026 Buick Envision Preferred Awdin 100 Mile House",
       "vin": "LRBFZMR46TD114920",
       "url": "https://willyml1979-dotcom.github.io/gustafson-s-central-chevrolet-gmc-buick-ltd-mirror/new/42cf0fa97f7a.html",
@@ -648,17 +675,6 @@
     },
     {
       "name": "New 2026 Chevrolet Silverado 1500 High Countryin 100 Mile House",
-      "vin": "3GCUKJE81TG452877",
-      "url": "https://willyml1979-dotcom.github.io/gustafson-s-central-chevrolet-gmc-buick-ltd-mirror/new/fba450c827a3.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Silverado 1500",
-      "condition": "new",
-      "price": 77995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Chevrolet Silverado 1500 High Countryin 100 Mile House",
       "vin": "1GCUKJE83TZ454260",
       "url": "https://willyml1979-dotcom.github.io/gustafson-s-central-chevrolet-gmc-buick-ltd-mirror/new/b73b69c09ec2.html",
       "year": 2026,
@@ -680,14 +696,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New 2026 Chevrolet Tahoe Z71in 100 Mile House",
-      "vin": "1GNS6PKD2TR472286",
-      "url": "https://willyml1979-dotcom.github.io/gustafson-s-central-chevrolet-gmc-buick-ltd-mirror/new/99a4b05f30d2.html",
+      "name": "New 2026 Chevrolet TrailBlazer Awd Activin 100 Mile House",
+      "vin": "KL79MSSL9TB340591",
+      "url": "https://willyml1979-dotcom.github.io/gustafson-s-central-chevrolet-gmc-buick-ltd-mirror/new/9b40e2815cde.html",
       "year": 2026,
       "make": "Chevrolet",
-      "model": "Tahoe",
+      "model": "Trailblazer",
       "condition": "new",
-      "price": 96995.0,
+      "price": 42029.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2026 Chevrolet TrailBlazer Awd Lsin 100 Mile House",
+      "vin": "KL79MNSL2TB338117",
+      "url": "https://willyml1979-dotcom.github.io/gustafson-s-central-chevrolet-gmc-buick-ltd-mirror/new/84275e0145f8.html",
+      "year": 2026,
+      "make": "Chevrolet",
+      "model": "Trailblazer",
+      "condition": "new",
+      "price": 33444.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2026 Chevrolet TrailBlazer Awd Activin 100 Mile House",
+      "vin": "KL79MSSL1TB340813",
+      "url": "https://willyml1979-dotcom.github.io/gustafson-s-central-chevrolet-gmc-buick-ltd-mirror/new/d262736ed631.html",
+      "year": 2026,
+      "make": "Chevrolet",
+      "model": "Trailblazer",
+      "condition": "new",
+      "price": 42029.0,
       "price_currency": "CAD"
     },
     {
@@ -859,18 +897,7 @@
       "make": "GMC",
       "model": "Sierra 1500",
       "condition": "new",
-      "price": 64995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 GMC Sierra 1500 Elevation Crewin 100 Mile House",
-      "vin": "3GTUUCED5TG387325",
-      "url": "https://willyml1979-dotcom.github.io/gustafson-s-central-chevrolet-gmc-buick-ltd-mirror/new/d3c6c15ccfcf.html",
-      "year": 2026,
-      "make": "GMC",
-      "model": "Sierra 1500",
-      "condition": "new",
-      "price": 64995.0,
+      "price": 66995.0,
       "price_currency": "CAD"
     },
     {
@@ -907,6 +934,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "New 2026 GMC Sierra 3500 Sle Crew Cabin 100 Mile House",
+      "vin": "1GT4UTEY3TF446215",
+      "url": "https://willyml1979-dotcom.github.io/gustafson-s-central-chevrolet-gmc-buick-ltd-mirror/new/b85c0f5fdc90.html",
+      "year": 2026,
+      "make": "GMC",
+      "model": "Sierra 3500",
+      "condition": "new",
+      "price": 93579.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "New 2026 GMC Sierra 1500 Denaliin 100 Mile House",
       "vin": "3GTUUGELXTG168276",
       "url": "https://willyml1979-dotcom.github.io/gustafson-s-central-chevrolet-gmc-buick-ltd-mirror/new/7dbd75aa1c21.html",
@@ -914,7 +952,7 @@
       "make": "GMC",
       "model": "Sierra 1500",
       "condition": "new",
-      "price": 80995.0,
+      "price": 82995.0,
       "price_currency": "CAD"
     },
     {
@@ -925,29 +963,7 @@
       "make": "GMC",
       "model": "Sierra 1500",
       "condition": "new",
-      "price": 78995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 GMC Sierra 1500 Denaliin 100 Mile House",
-      "vin": "3GTUUGEL4TG233946",
-      "url": "https://willyml1979-dotcom.github.io/gustafson-s-central-chevrolet-gmc-buick-ltd-mirror/new/cd7b9da04d18.html",
-      "year": 2026,
-      "make": "GMC",
-      "model": "Sierra 1500",
-      "condition": "new",
-      "price": 79995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 GMC Sierra 1500 Denali Ultimatein 100 Mile House",
-      "vin": "1GTUUHEL4TZ392410",
-      "url": "https://willyml1979-dotcom.github.io/gustafson-s-central-chevrolet-gmc-buick-ltd-mirror/new/fda8e15f9702.html",
-      "year": 2026,
-      "make": "GMC",
-      "model": "Sierra 1500",
-      "condition": "new",
-      "price": 91995.0,
+      "price": 80995.0,
       "price_currency": "CAD"
     },
     {
