@@ -1,7 +1,7 @@
 {
   "dealership": "Gustafson S Central Chevrolet Gmc Buick Ltd",
-  "generated_at": "2026-12-10T22:04:25",
-  "vehicle_count": 125,
+  "generated_at": "2026-12-10T22:41:13",
+  "vehicle_count": 126,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -210,7 +210,7 @@
       "vin": "1GKS2CK88TR304950",
       "url": "https://willyml1979-dotcom.github.io/gustafson-s-central-chevrolet-gmc-buick-ltd-mirror/new/db7b31bff675.html",
       "condition": "new",
-      "price": 112995.0,
+      "price": 113995.0,
       "price_currency": "CAD"
     },
     {
@@ -227,6 +227,14 @@
       "url": "https://willyml1979-dotcom.github.io/gustafson-s-central-chevrolet-gmc-buick-ltd-mirror/new/8dc5e2396eac.html",
       "condition": "new",
       "price": 45299.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Chevrolet Silverado 2027 for salein 100 Mile House",
+      "vin": "3GCUKDEN1VG115605",
+      "url": "https://willyml1979-dotcom.github.io/gustafson-s-central-chevrolet-gmc-buick-ltd-mirror/new/f8b4c57ac7f2.html",
+      "condition": "new",
+      "price": 105399.0,
       "price_currency": "CAD"
     },
     {
