@@ -1,18 +1,10 @@
 {
   "dealership": "Gustafson S Central Chevrolet Gmc Buick Ltd",
-  "generated_at": "2026-12-09T22:05:15",
-  "vehicle_count": 127,
+  "generated_at": "2026-12-10T22:04:25",
+  "vehicle_count": 125,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
-    {
-      "name": "Dodge Grand Caravan 2019 for salein 100 Mile House",
-      "vin": "2C4RDGBG5KR719218",
-      "url": "https://willyml1979-dotcom.github.io/gustafson-s-central-chevrolet-gmc-buick-ltd-mirror/used/9a6feaa33e2c.html",
-      "condition": "used",
-      "price": 14995.0,
-      "price_currency": "CAD"
-    },
     {
       "name": "GMC Yukon XL 2019 for salein 100 Mile House",
       "vin": "1GKS2HKJ1KR107018",
@@ -27,14 +19,6 @@
       "url": "https://willyml1979-dotcom.github.io/gustafson-s-central-chevrolet-gmc-buick-ltd-mirror/used/e5cc56f08f16.html",
       "condition": "used",
       "price": 36995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Buick Encore GX 2021 for salein 100 Mile House",
-      "vin": "KL4MMGSL0MB150099",
-      "url": "https://willyml1979-dotcom.github.io/gustafson-s-central-chevrolet-gmc-buick-ltd-mirror/used/79ca0ee5c742.html",
-      "condition": "used",
-      "price": 19995.0,
       "price_currency": "CAD"
     },
     {
@@ -793,36 +777,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 GMC Sierra 1500 ",
+      "name": "2026 GMC Sierra 1500in 100 Mile House",
       "vin": "3GTUUGELXTG168276",
       "url": "https://willyml1979-dotcom.github.io/gustafson-s-central-chevrolet-gmc-buick-ltd-mirror/used/182659483fb6.html",
       "year": 2026,
       "make": "GMC",
-      "model": "Sierra 1500",
+      "model": "Sierra",
       "condition": "used",
-      "price": 82995.0,
+      "price": 52799.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 GMC Sierra ",
-      "vin": "1GT4UZEY4TF396010",
+      "name": "2026 GMC Sierra 2500HDin 100 Mile House",
+      "vin": "1GT4UZEY6TF447460",
       "url": "https://willyml1979-dotcom.github.io/gustafson-s-central-chevrolet-gmc-buick-ltd-mirror/used/570427b67a99.html",
       "year": 2026,
       "make": "GMC",
-      "model": "Sierra",
+      "model": "Sierra 2500",
       "condition": "used",
-      "price": 129024.0,
+      "price": 69599.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 GMC Sierra ",
-      "vin": "1GT4UWEY6TF250982",
+      "name": "2026 GMC Sierra 3500HDin 100 Mile House",
+      "vin": "1GT4UTEY0TF439495",
       "url": "https://willyml1979-dotcom.github.io/gustafson-s-central-chevrolet-gmc-buick-ltd-mirror/used/16a64d0b051b.html",
       "year": 2026,
       "make": "GMC",
-      "model": "Sierra",
+      "model": "Sierra 3500",
       "condition": "used",
-      "price": 105995.0,
+      "price": 71599.0,
       "price_currency": "CAD"
     },
     {
@@ -1070,6 +1054,7 @@
     },
     {
       "name": "2027 Chevrolet Silverado 1500in 100 Mile House",
+      "vin": "3GCUKDEN1VG115605",
       "url": "https://willyml1979-dotcom.github.io/gustafson-s-central-chevrolet-gmc-buick-ltd-mirror/used/928ddeab6599.html",
       "year": 2027,
       "make": "Chevrolet",
